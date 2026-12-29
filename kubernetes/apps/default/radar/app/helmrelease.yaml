@@ -16,7 +16,7 @@ spec:
     image:
       repository: ghcr.io/skyhook-io/radar
       pullPolicy: IfNotPresent
-      tag: "v1.25.1"
+      tag: "1.25.1"
     rbac:
       create: true
       additionalRules:
