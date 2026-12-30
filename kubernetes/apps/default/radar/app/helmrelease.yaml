@@ -63,7 +63,7 @@ spec:
     service:
       type: ClusterIP
       port: 9280
-
+    allowedHosts: ["radar.onmyputer.com"]
     route:
       app:
         hostnames: ["radar.onmyputer.com"]
