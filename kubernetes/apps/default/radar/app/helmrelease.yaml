@@ -8,7 +8,7 @@ spec:
       chart: radar
       sourceRef:
         kind: HelmRepository
-        name: radar
+        name: skyhook
         namespace: flux-system
   interval: 1h
   values:
